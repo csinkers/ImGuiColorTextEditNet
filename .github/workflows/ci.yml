@@ -26,5 +26,5 @@ jobs:
     - name: Build with dotnet
       run: dotnet build --configuration Release src/TextEdit/ImGuiColorTextEditNet.csproj
     - name: Test with dotnet
-      run: dotnet test TextEdit.sln --configuration Release
+      run: dotnet test TextEdit.slnx --configuration Release
 

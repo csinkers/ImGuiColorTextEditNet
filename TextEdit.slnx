@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+  </Configurations>
+
+  <Project Path="src/TextEdit.Demo/TextEdit.Demo.csproj" />
+  <Project Path="src/TextEdit.HexaDemo/TextEdit.HexaDemo.csproj" />
+  <Project Path="src/TextEdit.Tests/TextEdit.Tests.csproj" />
+  <Project Path="src/TextEdit/ImGuiColorTextEditNet-Hexa.csproj" />
+  <Project Path="src/TextEdit/ImGuiColorTextEditNet.csproj" />
+</Solution>
