@@ -2,7 +2,9 @@
   "solution": "TextEdit.slnx",
   "solutionFolder": null,
   "mappings": {
-    "ImGui.NET": "../ImGui.NET/src/ImGui.NET/ImGui.NET.csproj"
+    "ImGui.NET": "../ImGui.NET/src/ImGui.NET/ImGui.NET.csproj",
+    "Hexa.NET.ImGui.Backends": "../hexa/Hexa.NET.ImGui/Hexa.NET.ImGui.Backends/Hexa.NET.ImGui.Backends.csproj",
+    "Hexa.NET.ImGui.Backends.SDL3": "../hexa/Hexa.NET.ImGui/Hexa.NET.ImGui.Backends.SDL3/Hexa.NET.ImGui.Backends.SDL3.csproj"
   },
   "removeProjects": true
 }

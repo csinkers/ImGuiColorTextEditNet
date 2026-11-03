@@ -146,7 +146,7 @@ public class StandardKeyboardInput : ITextEditorKeyboardInput
     public bool ColemakMode { get; set; } = false;
 
     /// <summary>Handles keyboard inputs for the text editor.</summary>
-    public void HandleKeyboardInputs()
+    public unsafe void HandleKeyboardInputs()
     {
         if (!ImGui.IsWindowFocused())
             return;
@@ -158,15 +158,12 @@ public class StandardKeyboardInput : ITextEditorKeyboardInput
         // As per #6341, make sure we don't set that on the deactivating frame.
         if (!_editor.Options.IsReadOnly)
         {
-            unsafe
-            {
-                ImGuiPlatformImeData* imeData = ImGui.ImGuiPlatformImeData();
-                imeData->WantVisible = 1; // true
-                imeData->WantTextInput = 1; // true
-                imeData->InputPos = ImGui.GetCursorScreenPos();
-                imeData->InputLineHeight = ImGui.GetTextLineHeightWithSpacing();
-                imeData->ViewportId = ImGui.GetWindowViewport().ID;
-            }
+            ImGuiPlatformImeData* imeData = ImGui.ImGuiPlatformImeData();
+            imeData->WantVisible = 1; // true
+            imeData->WantTextInput = 1; // true
+            imeData->InputPos = ImGui.GetCursorScreenPos();
+            imeData->InputLineHeight = ImGui.GetTextLineHeightWithSpacing();
+            imeData->ViewportId = ImGui.GetWindowViewport().ID;
         }
 #endif
 
