@@ -26,6 +26,10 @@ public static class Engine
         var guiContext = ImGui.CreateContext();
         ImGui.SetCurrentContext(guiContext);
 
+        SDL.GLSetAttribute(SDLGLAttr.ContextMajorVersion, 3);
+        SDL.GLSetAttribute(SDLGLAttr.ContextMinorVersion, 2);
+        SDL.GLSetAttribute(SDLGLAttr.ContextProfileMask, 1 /*SDL_GL_CONTEXT_PROFILE_CORE*/);
+
         var context = SDL.GLCreateContext(window);
         ImGuiImplSDL3.SetCurrentContext(guiContext);
         var windowPtr = new SDLWindowPtr((Hexa.NET.ImGui.Backends.SDL3.SDLWindow*)window);
